@@ -44,7 +44,7 @@ Ready!
 
 1. Install Appium 
    * For Windows usually we need to install **npm** (https://nodejs.org/en/) and run `npm install -g appium`
-   * All information is on official site https://appium.io/docs/en/about-appium/getting-started/?lang=en
+   * All information is on official site https://appium.io/docs/en/latest/quickstart/?lang=en
    * After installation make sure that you can run appium in terminal:
      * (for Windows) add appium directory to PATH environment variable. If you used 'npm install ...' command for installation appium will be in C:\Users\\{USER_NAME}\AppData\Roaming\npm 
      * (for Windows) if you see error message like 'File cannot be loaded because the execution of scripts is disabled on this system. Please see "get-help about_signing" for more details' open new PowerShell terminal 'as Administrator' and run this command `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
